@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Componentes Tailwind</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" href="index.css" />
   <style type="text/tailwindcss">
     @theme{
 
@@ -163,10 +162,7 @@
 <body>
 
   <section>
-    <h>Botones</h>
-  </section>
-  
-  
+    <h2>Botones</h2>
 
   <button type="button"
     class="text-(--text-color-700) bg-(--text-color-50) border border-(--text-color-500) hover:bg-(--text-color-500) hover:text-(--text-color-50) focus:ring-4 focus:ring-(--text-color-200) font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
@@ -174,7 +170,7 @@
   </button>
   <button type="button"
     class="text-(--background-800) bg-(--background-50) border border-(--background-300) hover:bg-(--background-100) hover:text-(--background-950) focus:ring-4 focus:ring-(--background-200) font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
-    Gray
+Gray
   </button>
   <button type="button"
     class="text-primary-700 bg-primary-50 border border-primary-500 hover:bg-primary-500 hover:text-primary-50 focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
@@ -188,13 +184,56 @@
     class="text-secondary-800 bg-secondary-50 border border-secondary-500 hover:bg-secondary-400 hover:text-secondary-950 focus:ring-4 focus:ring-secondary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
     Warning
   </button>
-
-   <section>
-    <h>Actions</h>
   </section>
 
-   <section>
-    <h>Badages</h>
+  <section>
+    <h1>Alerts</h1>
+    
+
+<div id="alert-small-1" class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-(--text-color-800) rounded-full bg-(--text-color-50) border border-(--text-color-200)" role="alert">
+  <span class="bg-(--text-color-100) text-(--text-color-800) py-0.5 px-2 rounded-full">New</span>
+  <div class="ms-2 text-sm">
+    Great job! You've acknowledged this <a href="#" class="font-medium underline hover:no-underline">significant</a> alert message.
+  </div>
+  <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+</div>
+
+<div id="alert-small-2" class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-accent-800 rounded-full bg-accent-50 border border-accent-200" role="alert">
+  <span class="bg-accent-100 text-accent-800 py-0.5 px-2 rounded-full">New</span>
+  <div class="ms-2 text-sm">
+    Great job! You've acknowledged this <a href="#" class="font-medium underline hover:no-underline">significant</a> alert message.
+  </div>
+  <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+</div>
+
+<div id="alert-small-3" class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-primary-800 rounded-full bg-primary-50 border border-primary-200" role="alert">
+  <span class="bg-primary-100 text-primary-800 py-0.5 px-2 rounded-full">New</span>
+  <div class="ms-2 text-sm">
+    Great job! You've acknowledged this <a href="#" class="font-medium underline hover:no-underline">significant</a> alert message.
+  </div>
+  <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+</div>
+
+<div id="alert-small-4" class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-secondary-800 rounded-full bg-secondary-50 border border-secondary-200" role="alert">
+  <span class="bg-secondary-100 text-secondary-800 py-0.5 px-2 rounded-full">New</span>
+  <div class="ms-2 text-sm">
+    Great job! You've acknowledged this <a href="#" class="font-medium underline hover:no-underline">significant</a> alert message.
+  </div>
+  <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+</div>
+
+<div id="alert-small-5" class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-(--background-800) rounded-full bg-(--background-50) border border-(--background-200)" role="alert">
+  <span class="bg-(--background-100) text-(--background-800) py-0.5 px-2 rounded-full">New</span>
+  <div class="ms-2 text-sm">
+    Great job! You've acknowledged this <a href="#" class="font-medium underline hover:no-underline">significant</a> alert message.
+  </div>
+  <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+</div>
+  </section>
+
+  <section>
+    <h2>Badages</h2>
+
   </section>
 </body>
 
