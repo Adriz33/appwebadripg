@@ -167,38 +167,58 @@
   <section>
     <h2 class="font-body text-2xl py-4">Botones</h2>
 
-    <button type="button" class="px-4 py-2 rounded-card bg-(--text-color-500) text-(--text-color-50) hover:bg-(--text-color-600)">Brand</button>
-    <button type="button" class="px-4 py-2 rounded-card bg-(--background-200) text-(--background-900) hover:bg-(--background-300)">Gray</button>
-    <button type="button" class="px-4 py-2 rounded-card bg-primary-500 text-primary-50 hover:bg-primary-600">Success</button>
-    <button type="button" class="px-4 py-2 rounded-card bg-accent-500 text-accent-50 hover:bg-accent-600">Danger</button>
-    <button type="button" class="px-4 py-2 rounded-card bg-secondary-400 text-secondary-950 hover:bg-secondary-500">Warning</button>
+    <button type="button"
+      class="px-4 py-2 rounded-card bg-(--text-color-500) text-(--text-color-50) hover:bg-(--text-color-600)">Brand</button>
+    <button type="button"
+      class="px-4 py-2 rounded-card bg-(--background-200) text-(--background-900) hover:bg-(--background-300)">Gray</button>
+    <button type="button"
+      class="px-4 py-2 rounded-card bg-primary-500 text-primary-50 hover:bg-primary-600">Success</button>
+    <button type="button"
+      class="px-4 py-2 rounded-card bg-accent-500 text-accent-50 hover:bg-accent-600">Danger</button>
+    <button type="button"
+      class="px-4 py-2 rounded-card bg-secondary-400 text-secondary-950 hover:bg-secondary-500">Warning</button>
   </section>
 
   <section>
     <h1 class="font-body text-2xl py-4">Alerts</h1>
 
-    <div class="p-4 mb-4 rounded-card bg-(--text-color-50) text-(--text-color-800)" role="alert">New: Great job! You've acknowledged this significant alert message.</div>
-    <div class="p-4 mb-4 rounded-card bg-accent-50 text-accent-800" role="alert">New: Great job! You've acknowledged this significant alert message.</div>
-    <div class="p-4 mb-4 rounded-card bg-primary-50 text-primary-800" role="alert">New: Great job! You've acknowledged this significant alert message.</div>
-    <div class="p-4 mb-4 rounded-card bg-secondary-50 text-secondary-800" role="alert">New: Great job! You've acknowledged this significant alert message.</div>
-    <div class="p-4 mb-4 rounded-card bg-(--background-50) text-(--background-800)" role="alert">New: Great job! You've acknowledged this significant alert message.</div>
+    <div class="p-4 mb-4 rounded-card bg-(--text-color-50) text-(--text-color-800)" role="alert">New: Great job! You've
+      acknowledged this significant alert message.</div>
+    <div class="p-4 mb-4 rounded-card bg-accent-50 text-accent-800" role="alert">New: Great job! You've acknowledged
+      this significant alert message.</div>
+    <div class="p-4 mb-4 rounded-card bg-primary-50 text-primary-800" role="alert">New: Great job! You've acknowledged
+      this significant alert message.</div>
+    <div class="p-4 mb-4 rounded-card bg-secondary-50 text-secondary-800" role="alert">New: Great job! You've
+      acknowledged this significant alert message.</div>
+    <div class="p-4 mb-4 rounded-card bg-(--background-50) text-(--background-800)" role="alert">New: Great job! You've
+      acknowledged this significant alert message.</div>
   </section>
 
   <section>
     <h2 class="font-body text-2xl py-4">Badages</h2>
 
-    <span class="px-2 py-1 rounded-card bg-(--text-color-50) text-(--text-color-700)">Brand</span>
-    <span class="px-2 py-1 rounded-card bg-(--background-50) text-(--background-700)">Gray</span>
-    <span class="px-2 py-1 rounded-card bg-primary-50 text-primary-700">Success</span>
-    <span class="px-2 py-1 rounded-card bg-accent-50 text-accent-700">Danger</span>
-    <span class="px-2 py-1 rounded-card bg-secondary-50 text-secondary-800">Warning</span>
+    <div class="flex gap-2">
+      <span class="px-2 py-1 text-sm rounded-card bg-primary-50 text-primary-700">Natural</span>
+      <span class="px-2 py-1 text-sm rounded-card bg-secondary-100 text-secondary-800">Más vendido</span>
+      <span class="px-2 py-1 text-sm rounded-card bg-primary-700 text-primary-50">Vegano</span>
+      <span class="px-2 py-1 text-sm rounded-card bg-(--text-color-50) text-(--text-color-700)">Perfumado</span>
+      <span class="px-2 py-1 text-sm rounded-card bg-accent-50 text-accent-700">Oferta</span>
+    </div>
   </section>
 
   <section>
     <h2 class="font-body text-2xl py-4">Navbar</h2>
 
-    <nav class="p-4 rounded-modal bg-(--background-50) border-b-4 border-secondary-700">
-      <span class="font-body text-xl text-(--background-900)">Logo</span>
+    <nav
+      class="p-4 rounded-modal flex justify-between items-center bg-(--background-50) border-b-4 border-secondary-700">
+
+      <img src="./assets/img/logo.svg" alt="Logo" class="h-10" />
+
+      <ul class="flex gap-6">
+        <li class="text-secondary-800">Inicio</li>
+        <li class="hover:text-secondary-700">Productos</li>
+        <li class="hover:text-secondary-700">Contacto</li>
+      </ul>
     </nav>
   </section>
 
@@ -206,8 +226,19 @@
     <h2 class="font-body text-2xl py-4">Footer</h2>
 
     <footer class="p-4 text-center rounded-card bg-(--background-50) text-(--background-700)">
-      &copy; 2026 <span class="font-body">Logo</span>. Todos los derechos reservados.
+      <img src="./assets/img/logo.svg" alt="Logo" class="mx-auto h-16" />
+      <p class="text-sm py-2">Los mejores productos para tu barba.</p>
+      <hr class="my-4 border-(--background-200)" />
+      <p class="text-sm">&copy; 2026 <span class="font-body">Logo</span>. Todos los derechos reservados.</p>
     </footer>
+  </section>
+
+  <section>
+    <h2>Cards</h2>
+  </section>
+
+  <section>
+    <h2>Login form</h2>
   </section>
 </body>
 
