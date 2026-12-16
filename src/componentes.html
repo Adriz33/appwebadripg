@@ -165,75 +165,278 @@
 <body class="max-w-5xl mx-auto p-card font-family">
 
   <section>
-    <h2 class="font-body text-2xl py-4">Botones</h2>
+    <h2 class="font-body text-2xl py-4">Buttons</h2>
 
     <button type="button"
-      class="px-4 py-2 rounded-card bg-(--text-color-500) text-(--text-color-50) hover:bg-(--text-color-600)">Ver producto</button>
+      class="text-(--text-color-700) bg-(--text-color-50) border border-(--text-color-500) hover:bg-(--text-color-500) hover:text-(--text-color-50) focus:ring-4 focus:ring-(--text-color-200) font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
+      Ver producto
+    </button>
     <button type="button"
-      class="px-4 py-2 rounded-card bg-(--background-200) text-(--background-900) hover:bg-(--background-300)">Cancelar</button>
+      class="text-(--background-800) bg-(--background-50) border border-(--background-300) hover:bg-(--background-100) hover:text-(--background-950) focus:ring-4 focus:ring-(--background-200) font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
+      Cancelar
+    </button>
     <button type="button"
-      class="px-4 py-2 rounded-card bg-primary-500 text-primary-50 hover:bg-primary-600">Comprar</button>
+      class="text-primary-700 bg-primary-50 border border-primary-500 hover:bg-primary-500 hover:text-primary-50 focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
+      Comprar
+    </button>
     <button type="button"
-      class="px-4 py-2 rounded-card bg-accent-500 text-accent-50 hover:bg-accent-600">Eliminar</button>
+      class="text-accent-700 bg-accent-50 border border-accent-500 hover:bg-accent-500 hover:text-accent-50 focus:ring-4 focus:ring-accent-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
+      Eliminar
+    </button>
     <button type="button"
-      class="px-4 py-2 rounded-card bg-secondary-400 text-secondary-950 hover:bg-secondary-500">Añadir al carrito</button>
+      class="text-secondary-800 bg-secondary-50 border border-secondary-500 hover:bg-secondary-400 hover:text-secondary-950 focus:ring-4 focus:ring-secondary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">
+      Añadir al carrito
+    </button>
   </section>
 
   <section>
-    <h1 class="font-body text-2xl py-4">Alerts</h1>
+    <h2 class="font-body text-2xl py-4">Alerts</h2>
 
-    <div class="p-4 mb-4 rounded-card bg-(--text-color-50) text-(--text-color-800)" role="alert">Novedad: ya está disponible nuestro nuevo aceite de sándalo para barba.</div>
-    <div class="p-4 mb-4 rounded-card bg-accent-50 text-accent-800" role="alert">Lo sentimos: la cera para bigote está agotada temporalmente.</div>
-    <div class="p-4 mb-4 rounded-card bg-primary-50 text-primary-800" role="alert">¡Listo! El bálsamo se ha añadido a tu carrito.</div>
-    <div class="p-4 mb-4 rounded-card bg-secondary-50 text-secondary-800" role="alert">Oferta: -20% en todos los kits de regalo solo esta semana.</div>
-    <div class="p-4 mb-4 rounded-card bg-(--background-50) text-(--background-800)" role="alert">Envío gratis en pedidos a partir de 30 €.</div>
+    <div id="alert-small-1"
+      class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-(--text-color-800) rounded-full bg-(--text-color-50) border border-(--text-color-200)"
+      role="alert">
+      <span class="bg-(--text-color-100) text-(--text-color-800) py-0.5 px-2 rounded-full">Novedad</span>
+      <div class="ms-2 text-sm">
+        Ya está disponible nuestro nuevo <a href="#" class="font-medium underline hover:no-underline">aceite de
+          sándalo</a> para barba.
+      </div>
+      <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+        fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7" />
+      </svg>
+    </div>
+
+    <div id="alert-small-2"
+      class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-accent-800 rounded-full bg-accent-50 border border-accent-200"
+      role="alert">
+      <span class="bg-accent-100 text-accent-800 py-0.5 px-2 rounded-full">Agotado</span>
+      <div class="ms-2 text-sm">
+        Lo sentimos, la <a href="#" class="font-medium underline hover:no-underline">cera para bigote</a> está agotada
+        temporalmente.
+      </div>
+      <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+        fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7" />
+      </svg>
+    </div>
+
+    <div id="alert-small-3"
+      class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-primary-800 rounded-full bg-primary-50 border border-primary-200"
+      role="alert">
+      <span class="bg-primary-100 text-primary-800 py-0.5 px-2 rounded-full">Listo</span>
+      <div class="ms-2 text-sm">
+        El bálsamo se ha añadido a tu <a href="#" class="font-medium underline hover:no-underline">carrito</a>.
+      </div>
+      <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+        fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7" />
+      </svg>
+    </div>
+
+    <div id="alert-small-4"
+      class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-secondary-800 rounded-full bg-secondary-50 border border-secondary-200"
+      role="alert">
+      <span class="bg-secondary-100 text-secondary-800 py-0.5 px-2 rounded-full">Oferta</span>
+      <div class="ms-2 text-sm">
+        -20% en todos los <a href="#" class="font-medium underline hover:no-underline">kits de regalo</a> solo esta
+        semana.
+      </div>
+      <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+        fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7" />
+      </svg>
+    </div>
+
+    <div id="alert-small-5"
+      class="w-auto inline-flex items-center p-1 pe-2 mb-4 text-sm text-(--background-800) rounded-full bg-(--background-50) border border-(--background-200)"
+      role="alert">
+      <span class="bg-(--background-100) text-(--background-800) py-0.5 px-2 rounded-full">Envío</span>
+      <div class="ms-2 text-sm">
+        <a href="#" class="font-medium underline hover:no-underline">Envío gratis</a> en pedidos a partir de 30 €.
+      </div>
+      <svg class="w-4 h-4 ms-1 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+        fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7" />
+      </svg>
+    </div>
   </section>
 
   <section>
-    <h2 class="font-body text-2xl py-4">Badages</h2>
+    <h2 class="font-body text-2xl py-4">Badges</h2>
 
-    <div class="flex gap-2">
-      <span class="px-2 py-1 text-sm rounded-card bg-primary-50 text-primary-700">Natural</span>
-      <span class="px-2 py-1 text-sm rounded-card bg-secondary-100 text-secondary-800">Más vendido</span>
-      <span class="px-2 py-1 text-sm rounded-card bg-primary-700 text-primary-50">Vegano</span>
-      <span class="px-2 py-1 text-sm rounded-card bg-(--text-color-50) text-(--text-color-700)">Perfumado</span>
-      <span class="px-2 py-1 text-sm rounded-card bg-accent-50 text-accent-700">Oferta</span>
+    <div class="flex flex-wrap gap-2">
+      <span
+        class="rounded-md bg-primary-50 px-1.5 py-1 text-xs font-medium text-primary-700 ring-1 ring-inset ring-primary-200">Natural</span>
+      <span
+        class="rounded-md bg-secondary-100 px-1.5 py-1 text-xs font-medium text-secondary-800 ring-1 ring-inset ring-secondary-300">Más
+        vendido</span>
+      <span
+        class="rounded-md bg-primary-700 px-1.5 py-1 text-xs font-medium text-primary-50 ring-1 ring-inset ring-primary-800">Vegano</span>
+      <span
+        class="rounded-md bg-(--text-color-50) px-1.5 py-1 text-xs font-medium text-(--text-color-700) ring-1 ring-inset ring-(--text-color-200)">Perfumado</span>
+      <span
+        class="rounded-md bg-accent-50 px-1.5 py-1 text-xs font-medium text-accent-700 ring-1 ring-inset ring-accent-200">Oferta</span>
     </div>
   </section>
 
   <section>
     <h2 class="font-body text-2xl py-4">Navbar</h2>
 
-    <nav
-      class="p-4 rounded-modal flex justify-between items-center bg-(--background-50) border-b-4 border-secondary-700">
-
-      <img src="./assets/img/logo.svg" alt="Logo" class="h-10" />
-
-      <ul class="flex gap-6">
-        <li class="text-secondary-800">Inicio</li>
-        <li class="hover:text-secondary-700">Productos</li>
-        <li class="hover:text-secondary-700">Contacto</li>
-      </ul>
+    <nav class="bg-(--background-50) w-full border-b-4 border-secondary-700 rounded-modal">
+      <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+        <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+          <img src="./assets/img/logo.svg" class="h-10" alt="Logo de Barba" />
+          <span class="self-center font-body text-xl text-(--background-900) whitespace-nowrap">Barba</span>
+        </a>
+        <button data-collapse-toggle="navbar-default" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-(--background-700) rounded-card md:hidden hover:bg-(--background-100) hover:text-(--background-900) focus:outline-none focus:ring-2 focus:ring-(--background-200)"
+          aria-controls="navbar-default" aria-expanded="false">
+          <span class="sr-only">Abrir menú principal</span>
+          <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+            viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+          </svg>
+        </button>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+          <ul
+            class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-(--background-200) rounded-card bg-(--background-100) md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-(--background-50)">
+            <li>
+              <a href="#"
+                class="block py-2 px-3 text-secondary-50 bg-secondary-800 rounded md:bg-transparent md:text-secondary-800 md:p-0"
+                aria-current="page">Inicio</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-3 text-(--background-900) rounded hover:bg-(--background-200) md:hover:bg-transparent md:border-0 md:hover:text-secondary-700 md:p-0">Productos</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block py-2 px-3 text-(--background-900) rounded hover:bg-(--background-200) md:hover:bg-transparent md:border-0 md:hover:text-secondary-700 md:p-0">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </section>
 
   <section>
     <h2 class="font-body text-2xl py-4">Footer</h2>
 
-    <footer class="p-4 text-center rounded-card bg-(--background-50) text-(--background-700)">
-      <img src="./assets/img/logo.svg" alt="Logo" class="mx-auto h-16" />
-      <p class="text-sm py-2">Los mejores productos para tu barba.</p>
-      <hr class="my-4 border-(--background-200)" />
-      <p class="text-sm">&copy; 2026 <span class="font-body">Logo</span>. Todos los derechos reservados.</p>
+    <footer class="bg-(--background-50) rounded-card shadow-card border border-(--background-200)">
+      <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+          <a href="#" class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse">
+            <img src="./assets/img/logo.svg" class="h-16" alt="Logo de Barba" />
+            <span class="text-(--background-900) self-center font-body text-2xl whitespace-nowrap">Barba</span>
+          </a>
+          <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-(--background-700) sm:mb-0">
+            <li>
+              <a href="#" class="hover:underline me-4 md:me-6">Inicio</a>
+            </li>
+            <li>
+              <a href="#" class="hover:underline me-4 md:me-6">Productos</a>
+            </li>
+            <li>
+              <a href="#" class="hover:underline">Contacto</a>
+            </li>
+          </ul>
+        </div>
+        <hr class="my-6 border-(--background-200) sm:mx-auto lg:my-8" />
+        <span class="block text-sm text-(--background-700) sm:text-center">Los mejores productos para tu barba. &copy;
+          2026 <a href="#" class="hover:underline">Barba</a>. Todos los derechos reservados.</span>
+      </div>
     </footer>
   </section>
 
   <section>
-    <h2>Cards</h2>
+    <h2 class="font-body text-2xl py-4">Cards</h2>
+    <div class="w-full max-w-sm bg-(--background-50) p-6 border border-(--background-200) rounded-card shadow-card">
+      <a href="#">
+        <img class="rounded-card mb-6 h-48 mx-auto" src="./assets/img/logo.svg" alt="Aceite de sándalo para la barba" />
+      </a>
+      <div>
+        <a href="#">
+          <h3 class="text-xl text-(--background-900) font-semibold tracking-tight">Aceite de sándalo</h3>
+        </a>
+      </div>
+      <div class="flex items-center mt-2 space-x-3 mb-6">
+        <div class="flex items-center space-x-1">
+          <svg class="w-5 h-5 text-secondary-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+          </svg>
+          <svg class="w-5 h-5 text-secondary-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+          </svg>
+          <svg class="w-5 h-5 text-secondary-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+          </svg>
+          <svg class="w-5 h-5 text-secondary-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+          </svg>
+          <svg class="w-5 h-5 text-secondary-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z" />
+          </svg>
+        </div>
+        <span
+          class="bg-(--text-color-50) border border-(--text-color-200) text-(--text-color-800) text-xs font-medium px-1.5 py-0.5 rounded-sm">4,8
+          de 5</span>
+      </div>
+      <div class="flex items-center justify-between mt-6">
+        <span class="text-3xl font-extrabold text-(--background-900)">14,95 €</span>
+        <button type="button"
+          class="text-secondary-950 bg-secondary-400 hover:bg-secondary-500 focus:ring-4 focus:ring-secondary-200 font-medium rounded-card text-sm px-3 py-2 focus:outline-none">
+          Añadir al carrito
+        </button>
+      </div>
+    </div>
   </section>
 
   <section>
-    <h2>Login form</h2>
+    <h2 class="font-body text-2xl py-4">Login form</h2>
+
+    <div class="w-full max-w-sm bg-(--background-50) p-6 border border-(--background-200) rounded-card shadow-card">
+      <form action="#">
+        <h3 class="text-xl font-semibold text-(--background-900) mb-6">Inicia sesión</h3>
+
+        <div class="mb-4">
+          <label for="email" class="block mb-2.5 text-sm font-medium text-(--background-900)">Tu email</label>
+          <input type="email" id="email"
+            class="block w-full px-3 py-2.5 text-sm text-(--background-900) bg-(--background-100) border border-(--background-300) rounded-card focus:ring-secondary-500 focus:border-secondary-500 placeholder:text-(--background-700)"
+            placeholder="nombre@ejemplo.com" required />
+        </div>
+        <div>
+          <label for="password" class="block mb-2.5 text-sm font-medium text-(--background-900)">Tu contraseña</label>
+          <input type="password" id="password"
+            class="block w-full px-3 py-2.5 text-sm text-(--background-900) bg-(--background-100) border border-(--background-300) rounded-card focus:ring-secondary-500 focus:border-secondary-500 placeholder:text-(--background-700)"
+            placeholder="*********" required />
+        </div>
+        <div class="flex items-start my-6">
+          <div class="flex items-center">
+            <input type="checkbox" id="remember" class="w-4 h-4 accent-secondary-500" />
+            <label for="remember" class="ms-2 text-sm font-medium text-(--background-900)">Recordarme</label>
+          </div>
+          <a href="#" class="ms-auto text-sm font-medium text-secondary-800 hover:underline">¿Has olvidado tu
+            contraseña?</a>
+        </div>
+        <button type="submit"
+          class="w-full mb-3 px-4 py-2.5 text-sm font-medium text-secondary-950 bg-secondary-400 hover:bg-secondary-500 focus:ring-4 focus:ring-secondary-200 focus:outline-none rounded-card">
+          Entrar
+        </button>
+        <div class="text-sm font-medium text-(--background-700)">
+          ¿No tienes cuenta? <a href="#" class="text-secondary-800 hover:underline">Crear cuenta</a>
+        </div>
+      </form>
+    </div>
   </section>
 </body>
 
