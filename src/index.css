@@ -142,7 +142,7 @@
 /* SOMBREADO */
 --shadow-card: 0 10px 25px -5px rgba(15 23 42 / 0.08);
 
-/* ANIMACION PERSONALIZADA PULSO MÁS VIVO QU EEL GENÉRICO */
+/* ANIMACION PERSONALIZADA PULSO MÁS VIVO QUE EL GENÉRICO */
 --animate-pulse-vivid: vivid-pulse 1.5s ease-in-out infinite;
     @keyframes vivid-pulse {
     0%, 100% {opacity: 1; transform: scale(1.1);}
